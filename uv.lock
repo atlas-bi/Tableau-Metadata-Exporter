@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.11'",
@@ -1463,7 +1463,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "lxml", specifier = ">=6.0.0" },
-    { name = "paramiko", specifier = ">=3.0.0" },
+    { name = "paramiko", specifier = ">=3.5.1" },
     { name = "psycopg2-binary", specifier = ">=2.9.0" },
     { name = "pyodbc", specifier = ">=5.0.0" },
     { name = "python-dotenv", specifier = ">=1.0.0" },
@@ -1471,7 +1471,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "python-semantic-release", specifier = ">=9.0.0" },
+    { name = "python-semantic-release", specifier = ">=9.21.2" },
     { name = "ruff", specifier = ">=0.4.0" },
 ]
 
